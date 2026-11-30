@@ -82,7 +82,7 @@ flowchart LR
 The repository may evolve as the team integrates the remaining components. The main code areas include:
 
 ```text
-SENTINEL-X/
+LORA-CAST/
 ├── backend/
 │   ├── app/
 │   │   ├── api/
@@ -118,19 +118,21 @@ SENTINEL-X/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/VenomStriker859/SENTINEL-X.git
-cd SENTINEL-X
+git clone https://github.com/VenomStriker859/LORA-CAST.git
+cd LORA-CAST
 ```
 
 ### 2. Create and activate a virtual environment
 
 **Windows PowerShell**
+
 ```powershell
 py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
 
 **Linux / macOS**
+
 ```bash
 python3.12 -m venv .venv
 source .venv/bin/activate
@@ -192,12 +194,14 @@ The WebSocket package uses structured event messages, generally containing an ev
 From the repository root with the virtual environment activated:
 
 **Windows PowerShell**
+
 ```powershell
 $env:PYTHONPATH = "$PWD\backend;$PWD"
 python -m pytest -vv backend\tests ws\tests
 ```
 
 **Linux / macOS**
+
 ```bash
 PYTHONPATH="backend:." python -m pytest -vv backend/tests ws/tests
 ```
@@ -223,7 +227,7 @@ A GitHub Actions workflow runs backend tests on relevant pushes and pull request
 
 ## 🤝 Contributing
 
-Sentinel-X is being developed collaboratively. To keep changes easy to review:
+LORA-CAST is being developed collaboratively. To keep changes easy to review:
 
 1. Coordinate with the team before modifying shared components.
 2. Create a separate branch for your work.
@@ -235,7 +239,7 @@ Sentinel-X is being developed collaboratively. To keep changes easy to review:
 
 ## 🔐 Security & Deployment
 
-Sentinel-X is under active development and should **not be considered production-ready** without further review. Before deployment, evaluate authentication, authorization, input validation, rate limiting, secure media storage, logging, secrets management, and network transport security.
+LORA-CAST is under active development and should **not be considered production-ready** without further review. Before deployment, evaluate authentication, authorization, input validation, rate limiting, secure media storage, logging, secrets management, and network transport security.
 
 Do not expose a development server directly to the public internet.
 
@@ -243,13 +247,13 @@ Do not expose a development server directly to the public internet.
 
 Built collaboratively as a hardware-and-software integration project.
 
-- **Repository:** [VenomStriker859/SENTINEL-X](https://github.com/VenomStriker859/SENTINEL-X)
+- **Repository:** [VenomStriker859/LORA-CAST](https://github.com/VenomStriker859/LORA-CAST)
 - **Issues and contributions:** Use GitHub Issues and Pull Requests to coordinate work.
 
 ---
 
 <p align="center">
-  <strong>🛡️ SENTINEL-X</strong><br>
+  <strong>🛡️ LORA-CAST</strong><br>
   Connecting devices. Delivering signals. Building situational awareness.
 </p>
 
