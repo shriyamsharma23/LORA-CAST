@@ -1,6 +1,6 @@
-<h1 align="center">🛡️ SENTINEL-X</h1>
+<h1 align="center">🛡️ LORA-CAST</h1>
 
-<h3 align="center">Real-Time Tactical Communication & Situational Awareness</h3>
+<h3 align="center">LoRa-Based Distributed Tactical Communication and Situational Awareness System.</h3>
 
 <p align="center">
   Connecting field devices, backend services, and live dashboards in one communication platform.
@@ -15,9 +15,9 @@
 
 ---
 
-## 🚀 What is Sentinel-X?
+## 🚀 What is LORA-CAST?
 
-**Sentinel-X** is a real-time communication and situational-awareness project designed to connect ESP32-based field devices, LoRa communication, a FastAPI backend, and a web dashboard.
+**LORA-CAST** is a real-time communication and situational-awareness project designed to connect ESP32-based field devices, LoRa communication, a FastAPI backend, and a web dashboard.
 
 The goal is to move field information from device to dashboard through a modular architecture—with support for messages, device information, alerts, and planned media capabilities such as images and audio.
 
