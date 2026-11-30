@@ -1,4 +1,7 @@
-<h1 align="center">📡 LORA-CAST</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=45&pause=1000&color=00E5FF&center=true&vCenter=true&width=750&height=90&lines=LORA-CAST+%F0%9F%93%A1" alt="LORA-CAST Animated Title">
+</p>
 
 <h3 align="center">LoRa-Based Distributed Tactical Communication & Situational Awareness System</h3>
 
@@ -11,7 +14,7 @@
   <img src="https://img.shields.io/badge/ESP32-Hardware-black?style=for-the-badge&logo=espressif">
   <img src="https://img.shields.io/badge/LoRa-Wireless%20Communication-7B2CBF?style=for-the-badge">
   <img src="https://img.shields.io/badge/Python-Backend-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/FastAPI-API-009688?style=for-the-badge&logo=fastapi">
+  <img src="https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge&logo=fastapi">
   <img src="https://img.shields.io/badge/WebSockets-Real--Time-6A5ACD?style=for-the-badge">
 </p>
 
@@ -24,7 +27,7 @@
 
 ---
 
-## 🌐 &nbsp;01. The Mission
+## 🌐 01. The Mission
 
 **LORA-CAST** is an integrated hardware and software communication platform designed to establish connectivity between distributed field devices and a centralized situational-awareness dashboard.
 
@@ -36,7 +39,7 @@ From wireless data transmission to live dashboard updates, LORA-CAST brings embe
 
 ---
 
-## ⚡ &nbsp;02. System Capabilities
+## ⚡ 02. System Capabilities
 
 <table>
 <tr>
@@ -102,7 +105,11 @@ From wireless data transmission to live dashboard updates, LORA-CAST brings embe
 
 ---
 
-## 🏗️ &nbsp;03. System Architecture
+## 🏗️ 03. System Architecture
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&pause=1000&color=00E5FF&center=true&vCenter=true&width=750&height=55&lines=SYSTEM+ARCHITECTURE;HARDWARE+%E2%86%92+BACKEND+%E2%86%92+DASHBOARD;REAL-TIME+COMMUNICATION" alt="Animated Architecture Heading">
+</p>
 
 <p align="center">
   <b>From the field to the dashboard — one integrated communication pipeline.</b>
@@ -110,7 +117,7 @@ From wireless data transmission to live dashboard updates, LORA-CAST brings embe
 
 ```mermaid
 flowchart TD
-    A["📡 ESP32 Field Devices"] <-->|"LoRa"| B["📶 LoRa Receiver"]
+    A["📡 ESP32 Field Devices"] <-->|"LoRa Communication"| B["📶 LoRa Receiver"]
     B <--> C["🐍 Python Serial Bridge"]
     C <--> D["⚡ FastAPI Backend"]
 
@@ -141,7 +148,7 @@ flowchart TD
 
 ---
 
-## 🧰 &nbsp;04. Technology Arsenal
+## 🧰 04. Technology Arsenal
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,fastapi,cpp,arduino,js,react,nodejs,postgres,git,github" />
@@ -166,9 +173,9 @@ flowchart TD
 
 ---
 
-## 🧠 &nbsp;05. Backend Engineering
+## 🧠 05. Backend Engineering
 
-The backend acts as the central intelligence layer of LORA-CAST, connecting hardware communication with database services and the frontend dashboard.
+The backend acts as the central processing layer of LORA-CAST, connecting hardware communication with database services and the frontend dashboard.
 
 ### ⚡ FastAPI REST Services
 
@@ -219,7 +226,7 @@ Frontend Playback
 
 ---
 
-## 📂 &nbsp;06. Project Structure
+## 📂 06. Project Structure
 
 ```text
 LORA-CAST/
@@ -260,7 +267,7 @@ LORA-CAST/
 
 ---
 
-## 🚀 &nbsp;07. Getting Started
+## 🚀 07. Getting Started
 
 ### Prerequisites
 
@@ -271,14 +278,14 @@ LORA-CAST/
 - Supabase project credentials.
 - Node.js and npm for the frontend.
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/VenomStriker859/LORA-CAST.git
 cd LORA-CAST
 ```
 
-### 2. Create a virtual environment
+### 2. Create a Virtual Environment
 
 **Windows PowerShell**
 
@@ -294,7 +301,7 @@ python3.12 -m venv .venv
 source .venv/bin/activate
 ```
 
-### 3. Install dependencies
+### 3. Install Dependencies
 
 ```bash
 python -m pip install --upgrade pip
@@ -302,7 +309,7 @@ python -m pip install -r backend/requirements.txt
 python -m pip install pytest httpx
 ```
 
-### 4. Configure environment variables
+### 4. Configure Environment Variables
 
 Create a `.env` file using the variable names expected by the backend:
 
@@ -313,7 +320,7 @@ SUPABASE_KEY=your_supabase_key
 
 Never upload credentials or private configuration files to GitHub.
 
-### 5. Start the backend
+### 5. Start the Backend
 
 ```bash
 python -m uvicorn app.main:app --app-dir backend --reload --host 127.0.0.1 --port 8000
@@ -326,7 +333,7 @@ python -m uvicorn app.main:app --app-dir backend --reload --host 127.0.0.1 --por
 | ReDoc | `http://127.0.0.1:8000/redoc` |
 | WebSocket | `ws://127.0.0.1:8000/ws` |
 
-### 6. Start the serial bridge
+### 6. Start the Serial Bridge
 
 Configure the receiver's correct COM port and baud rate, then run:
 
@@ -334,7 +341,7 @@ Configure the receiver's correct COM port and baud rate, then run:
 python serial_bridge.py
 ```
 
-### 7. Start the frontend
+### 7. Start the Frontend
 
 Navigate to the frontend directory, install its dependencies, and launch the development server:
 
@@ -345,7 +352,7 @@ npm run dev
 
 ---
 
-## 🧪 &nbsp;08. Testing
+## 🧪 08. Testing
 
 The backend includes automated tests for API functionality and WebSocket behavior.
 
@@ -366,7 +373,7 @@ The integrated system should also be tested with the hardware, serial bridge, ba
 
 ---
 
-## ✅ &nbsp;09. Project Milestones
+## ✅ 09. Project Milestones
 
 | Development Area | Status |
 |---|---|
@@ -386,7 +393,7 @@ The integrated system should also be tested with the hardware, serial bridge, ba
 
 ---
 
-## 🔮 &nbsp;10. Future Possibilities
+## 🔮 10. Future Possibilities
 
 Technology never stops evolving. Potential enhancements include:
 
@@ -401,7 +408,7 @@ Technology never stops evolving. Potential enhancements include:
 
 ---
 
-## 👥 &nbsp;11. Project Information
+## 👥 11. Project Information
 
 | Detail | Description |
 |---|---|
@@ -419,7 +426,7 @@ Technology never stops evolving. Potential enhancements include:
 <h2 align="center">💙 A SIGNAL RECEIVED. A PROJECT COMPLETED.</h2>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&pause=1000&color=00E5FF&center=true&vCenter=true&width=550&height=65&lines=TRANSMISSION+COMPLETE...;ALL+SYSTEMS+CONNECTED+%E2%9C%93;THANK+YOU+FOR+VISITING+%F0%9F%92%99;SEE+YOU+ON+THE+NEXT+MISSION+%F0%9F%9A%80" alt="Animated thank you message">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&height=65&lines=TRANSMISSION+COMPLETE...;ALL+SYSTEMS+CONNECTED+%E2%9C%93;THANK+YOU+FOR+VISITING+%F0%9F%92%99;SEE+YOU+ON+THE+NEXT+MISSION+%F0%9F%9A%80" alt="Animated Thank You Message">
 </p>
 
 <p align="center">
