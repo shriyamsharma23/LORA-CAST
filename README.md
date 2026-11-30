@@ -1,88 +1,229 @@
-<h1 align="center">🛡️ LORA-CAST</h1>
+<h1 align="center">📡 LORA-CAST</h1>
 
-<h3 align="center">LoRa-Based Distributed Tactical Communication and Situational Awareness System.</h3>
+<h3 align="center">LoRa-Based Distributed Tactical Communication & Situational Awareness System</h3>
 
 <p align="center">
-  Connecting field devices, backend services, and live dashboards in one communication platform.
+  <i>Connecting field devices. Delivering intelligence. Enabling real-time awareness.</i>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Active%20Development-orange?style=for-the-badge" alt="Project status">
-  <img src="https://img.shields.io/badge/Python-3.12%2B-blue?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/WebSockets-Realtime-6A5ACD?style=for-the-badge" alt="WebSockets">
+  <img src="https://img.shields.io/badge/STATUS-COMPLETED-00C853?style=for-the-badge&logo=checkmarx&logoColor=white">
+  <img src="https://img.shields.io/badge/ESP32-Hardware-black?style=for-the-badge&logo=espressif">
+  <img src="https://img.shields.io/badge/LoRa-Wireless%20Communication-7B2CBF?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Python-Backend-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/FastAPI-API-009688?style=for-the-badge&logo=fastapi">
+  <img src="https://img.shields.io/badge/WebSockets-Real--Time-6A5ACD?style=for-the-badge">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Embedded%20Systems-ESP32-blue?style=flat-square">
+  <img src="https://img.shields.io/badge/Database-Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white">
+  <img src="https://img.shields.io/badge/Communication-LoRa-orange?style=flat-square">
+  <img src="https://img.shields.io/badge/Platform-IoT-informational?style=flat-square">
 </p>
 
 ---
 
-## 🚀 What is LORA-CAST?
+## 🌐 &nbsp;01. The Mission
 
-**LORA-CAST** is a real-time communication and situational-awareness project designed to connect ESP32-based field devices, LoRa communication, a FastAPI backend, and a web dashboard.
+**LORA-CAST** is an integrated hardware and software communication platform designed to establish connectivity between distributed field devices and a centralized situational-awareness dashboard.
 
-The goal is to move field information from device to dashboard through a modular architecture—with support for messages, device information, alerts, and planned media capabilities such as images and audio.
+Built around **ESP32 and LoRa technology**, the system collects, transmits, processes, and visualizes field information through an integrated communication pipeline.
 
-> **Project vision:** Field device → communication link → backend API → real-time events → dashboard.
+From wireless data transmission to live dashboard updates, LORA-CAST brings embedded systems, multimedia communication, backend infrastructure, and real-time monitoring together.
 
-## ✨ Core Capabilities
+> **One network. Multiple devices. Real-time information.**
 
-- ⚡ **REST API:** HTTP endpoints for messages, devices, and alerts.
-- 🔌 **WebSocket channel:** A real-time connection at `/ws` for supported event messages.
-- 🚨 **Alert handling:** Create, retrieve, and resolve alerts through backend API routes.
-- 📡 **Hardware integration path:** Designed to connect ESP32 and LoRa communication through a separate serial bridge.
-- 🧪 **Automated tests:** Backend and WebSocket tests help catch regressions as the project evolves.
-- 🧩 **Modular structure:** API routes, schemas, services, and WebSocket logic are separated into dedicated modules.
+---
 
-### 🛠️ Work in progress
+## ⚡ &nbsp;02. System Capabilities
 
-- ESP32/LoRa serial communication bridge.
-- Frontend integration with REST endpoints and WebSocket events.
-- Database integration and persistence verification.
-- Image and audio upload, storage, retrieval, and event notifications.
-- Full end-to-end testing across hardware, backend, and frontend.
+<table>
+<tr>
+<td width="50%">
 
-These items are planned or in progress; they should not be considered complete until implemented and tested.
+### 📡 LoRa Communication
+- Wireless communication between field nodes.
+- ESP32-based hardware integration.
+- Long-range data transmission.
+- Receiver-side data handling.
 
-## 🏗️ Architecture
+</td>
+<td width="50%">
+
+### 📍 GPS Integration
+- Location data collection.
+- GPS information transmission.
+- Device location awareness.
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 📸 Image Transmission
+- Camera-based image capture.
+- Image data transmission.
+- Backend media processing.
+- Dashboard image visualization.
+
+</td>
+<td width="50%">
+
+### 🎙️ Audio Communication
+- Audio recording.
+- ADPCM-based audio handling.
+- Audio decoding and WAV conversion.
+- Frontend audio playback.
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### ⚙️ Backend Infrastructure
+- FastAPI REST endpoints.
+- Message and device management.
+- Alert management.
+- Supabase integration.
+
+</td>
+<td width="50%">
+
+### 🔴 Real-Time Monitoring
+- WebSocket communication.
+- Live event broadcasting.
+- Dashboard updates.
+- Multimedia event handling.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🏗️ &nbsp;03. System Architecture
+
+<p align="center">
+  <b>From the field to the dashboard — one integrated communication pipeline.</b>
+</p>
 
 ```mermaid
-flowchart LR
-    A["ESP32 / Field Device"] <-->|"LoRa"| B["LoRa Receiver"]
-    B <-->|"Serial bridge · planned"| C["FastAPI Backend"]
-    C --> D["REST API"]
-    C <--> E["WebSocket · /ws"]
-    D <--> F["Web Dashboard · integration in progress"]
-    E <--> F
-    C <--> G["Database · integration in progress"]
-    C -. "Planned media support" .-> H["Image & Audio Storage"]
+flowchart TD
+    A["📡 ESP32 Field Devices"] <-->|"LoRa"| B["📶 LoRa Receiver"]
+    B <--> C["🐍 Python Serial Bridge"]
+    C <--> D["⚡ FastAPI Backend"]
+
+    D --> E["REST API"]
+    D <--> F["WebSocket Server"]
+
+    D <--> G[("Supabase PostgreSQL")]
+    D <--> H[("Supabase Storage")]
+
+    E <--> I["🖥️ Web Dashboard"]
+    F <--> I
+
+    H --> I
 ```
 
-### Intended data flow
+### 🔄 How It Works
 
-1. A field device produces a message or event.
-2. The receiver obtains data over the device communication link.
-3. A serial bridge passes the data to the backend (integration in progress).
-4. FastAPI exposes API operations and WebSocket events.
-5. The dashboard consumes API responses and real-time events.
-6. Planned media support will add controlled image/audio upload and retrieval.
+| Stage | Operation |
+|---|---|
+| 01 | ESP32 devices collect information from connected modules. |
+| 02 | Data is transmitted wirelessly using LoRa. |
+| 03 | The receiver obtains incoming communication packets. |
+| 04 | Python serial bridge transfers received data to the backend. |
+| 05 | FastAPI processes messages, device information, and alerts. |
+| 06 | Supabase handles persistent data and media storage. |
+| 07 | WebSockets distribute real-time events. |
+| 08 | The frontend dashboard displays incoming information. |
 
-## 🧰 Tech Stack
+---
 
-| Layer | Technology | Purpose |
-|---|---|---|
-| Backend API | Python, FastAPI | HTTP endpoints and application logic |
-| Real-time communication | WebSockets | Live client connections and events |
-| Data validation | Pydantic | Request and response models |
-| ASGI server | Uvicorn | Run the FastAPI application |
-| Hardware | ESP32 + LoRa | Field-device communication; integration in progress |
-| Frontend | Team web client | Dashboard integration in progress |
-| Testing | pytest, FastAPI TestClient | Automated backend/API checks |
+## 🧰 &nbsp;04. Technology Arsenal
 
-## 📂 Project Structure
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,cpp,arduino,js,react,nodejs,postgres,git,github" />
+</p>
 
-The repository may evolve as the team integrates the remaining components. The main code areas include:
+| Category | Technologies |
+|---|---|
+| Microcontroller | ESP32 |
+| Wireless Communication | LoRa |
+| Embedded Development | Arduino / C++ |
+| Location Tracking | GPS |
+| Hardware Integration | Serial Communication |
+| Backend | Python, FastAPI |
+| Real-Time Communication | WebSockets |
+| Data Validation | Pydantic |
+| Application Server | Uvicorn |
+| Database | Supabase PostgreSQL |
+| Media Storage | Supabase Storage |
+| Frontend | Web Technologies |
+| Testing | pytest, FastAPI TestClient |
+| Version Control | Git, GitHub |
+
+---
+
+## 🧠 &nbsp;05. Backend Engineering
+
+The backend acts as the central intelligence layer of LORA-CAST, connecting hardware communication with database services and the frontend dashboard.
+
+### ⚡ FastAPI REST Services
+
+| Module | Function |
+|---|---|
+| Health | API health monitoring |
+| Messages | Message creation and retrieval |
+| Devices | Device information management |
+| Alerts | Alert creation, retrieval, and resolution |
+| Media | Media handling and storage operations |
+
+### 🔌 WebSocket Communication
+
+**Endpoint:**
+
+```text
+ws://127.0.0.1:8000/ws
+```
+
+The WebSocket layer provides persistent communication and supports structured real-time events, including:
+
+- `connected`
+- `pong`
+- `error`
+- `new_message`
+- `alert`
+
+### 🎧 Audio Processing Pipeline
+
+```text
+Audio Recording
+      │
+      ▼
+Encoded Audio Data
+      │
+      ▼
+ADPCM Decoding
+      │
+      ▼
+WAV Conversion
+      │
+      ▼
+Backend Processing
+      │
+      ▼
+Frontend Playback
+```
+
+---
+
+## 📂 &nbsp;06. Project Structure
 
 ```text
 LORA-CAST/
+│
 ├── backend/
 │   ├── app/
 │   │   ├── api/
@@ -92,28 +233,43 @@ LORA-CAST/
 │   │   │       └── messages.py
 │   │   ├── schemas/
 │   │   ├── services/
+│   │   ├── websocket_router.py
 │   │   └── main.py
+│   │
 │   ├── tests/
 │   └── requirements.txt
+│
 ├── ws/
 │   ├── manager.py
 │   ├── events.py
 │   └── tests/
+│
+├── hardware/
+│   └── ESP32 and LoRa Firmware
+│
+├── serial_bridge.py
+│
 ├── .github/
 │   └── workflows/
 │       └── backend-tests.yml
+│
 └── README.md
 ```
 
-*This is a guide to the main code areas, not an exhaustive file listing.*
+*The structure illustrates the main logical components; actual paths may vary across the integrated repository.*
 
-## ⚙️ Getting Started
+---
+
+## 🚀 &nbsp;07. Getting Started
 
 ### Prerequisites
 
-- Python 3.12 (recommended to match the current CI workflow)
-- Git
-- PowerShell, Command Prompt, or a Unix-like terminal
+- Python 3.12 or compatible version.
+- Git.
+- ESP32 development environment.
+- Required LoRa and peripheral hardware.
+- Supabase project credentials.
+- Node.js and npm for the frontend.
 
 ### 1. Clone the repository
 
@@ -122,7 +278,7 @@ git clone https://github.com/VenomStriker859/LORA-CAST.git
 cd LORA-CAST
 ```
 
-### 2. Create and activate a virtual environment
+### 2. Create a virtual environment
 
 **Windows PowerShell**
 
@@ -146,52 +302,52 @@ python -m pip install -r backend/requirements.txt
 python -m pip install pytest httpx
 ```
 
-### 4. Start the backend
+### 4. Configure environment variables
 
-Run this from the repository root:
+Create a `.env` file using the variable names expected by the backend:
+
+```env
+SUPABASE_URL=your_supabase_project_url
+SUPABASE_KEY=your_supabase_key
+```
+
+Never upload credentials or private configuration files to GitHub.
+
+### 5. Start the backend
 
 ```bash
 python -m uvicorn app.main:app --app-dir backend --reload --host 127.0.0.1 --port 8000
 ```
 
-When the server starts, open:
-
-- **API base:** `http://127.0.0.1:8000`
-- **Interactive API docs:** `http://127.0.0.1:8000/docs`
-- **Alternative API docs:** `http://127.0.0.1:8000/redoc`
-- **WebSocket:** `ws://127.0.0.1:8000/ws`
-
-The `/docs` page shows the routes exposed by the running version of the application.
-
-## 🔌 API Overview
-
-The backend currently organizes HTTP routes around these areas:
-
-| Area | Purpose |
+| Service | Address |
 |---|---|
-| Health | Check whether the API is responding |
-| Messages | Create and retrieve messages; handle duplicate-message responses |
-| Devices | Access device-related API operations |
-| Alerts | Create, retrieve, and resolve alerts |
-| WebSocket | Maintain a real-time connection and exchange supported events |
+| Backend | `http://127.0.0.1:8000` |
+| Swagger UI | `http://127.0.0.1:8000/docs` |
+| ReDoc | `http://127.0.0.1:8000/redoc` |
+| WebSocket | `ws://127.0.0.1:8000/ws` |
 
-For exact paths, request schemas, and response examples, use the running `/docs` page. Proposed image/audio endpoints should not be considered available until implemented and documented.
+### 6. Start the serial bridge
 
-### WebSocket
+Configure the receiver's correct COM port and baud rate, then run:
 
-Connect to:
-
-```text
-ws://127.0.0.1:8000/ws
+```bash
+python serial_bridge.py
 ```
 
-The WebSocket package uses structured event messages, generally containing an event name, data, and a timestamp. Supported event names in the current implementation include `connected`, `pong`, `error`, `new_message`, and `alert`; the precise payload depends on the event.
+### 7. Start the frontend
 
-**Testing note:** API-triggered broadcasts have tests using a mocked broadcast manager. Verify the complete live REST-to-WebSocket path during end-to-end testing.
+Navigate to the frontend directory, install its dependencies, and launch the development server:
 
-## 🧪 Run Tests
+```bash
+npm install
+npm run dev
+```
 
-From the repository root with the virtual environment activated:
+---
+
+## 🧪 &nbsp;08. Testing
+
+The backend includes automated tests for API functionality and WebSocket behavior.
 
 **Windows PowerShell**
 
@@ -206,57 +362,74 @@ python -m pytest -vv backend\tests ws\tests
 PYTHONPATH="backend:." python -m pytest -vv backend/tests ws/tests
 ```
 
-The development test suite previously passed **27 tests**. Run the tests again or check the latest GitHub Actions run for current status, since results can change with new commits.
-
-A GitHub Actions workflow runs backend tests on relevant pushes and pull requests to `tester/rough`.
-
-## 🗺️ Roadmap
-
-- [x] FastAPI application and core REST route groups
-- [x] WebSocket connection and event manager
-- [x] Automated backend and WebSocket tests
-- [x] CI workflow for backend tests
-- [ ] Complete database integration and verify persistence
-- [ ] Complete ESP32/LoRa serial bridge
-- [ ] Connect frontend to REST APIs and WebSocket events
-- [ ] Implement image upload, storage, and retrieval
-- [ ] Implement audio upload, storage, and retrieval
-- [ ] Add media metadata and notifications
-- [ ] Run full hardware-to-dashboard end-to-end tests
-- [ ] Review authentication, authorization, and production deployment requirements
-
-## 🤝 Contributing
-
-LORA-CAST is being developed collaboratively. To keep changes easy to review:
-
-1. Coordinate with the team before modifying shared components.
-2. Create a separate branch for your work.
-3. Keep changes focused and avoid duplicating existing API or WebSocket logic.
-4. Add or update tests when behavior changes.
-5. Run the test suite before opening a pull request.
-6. Document new endpoints, event payloads, configuration, and setup steps.
-7. Never commit credentials, `.env` files, private keys, virtual environments, or generated artifacts.
-
-## 🔐 Security & Deployment
-
-LORA-CAST is under active development and should **not be considered production-ready** without further review. Before deployment, evaluate authentication, authorization, input validation, rate limiting, secure media storage, logging, secrets management, and network transport security.
-
-Do not expose a development server directly to the public internet.
-
-## 👥 Project
-
-Built collaboratively as a hardware-and-software integration project.
-
-- **Repository:** [VenomStriker859/LORA-CAST](https://github.com/VenomStriker859/LORA-CAST)
-- **Issues and contributions:** Use GitHub Issues and Pull Requests to coordinate work.
+The integrated system should also be tested with the hardware, serial bridge, backend, database, and frontend operating together.
 
 ---
 
+## ✅ &nbsp;09. Project Milestones
+
+| Development Area | Status |
+|---|---|
+| ESP32 Hardware Development | ✅ Complete |
+| LoRa Communication | ✅ Complete |
+| GPS Integration | ✅ Complete |
+| Image Transmission | ✅ Complete |
+| Audio Recording & Transmission | ✅ Complete |
+| Serial Bridge Integration | ✅ Complete |
+| FastAPI Backend | ✅ Complete |
+| REST API Development | ✅ Complete |
+| WebSocket Integration | ✅ Complete |
+| Supabase Integration | ✅ Complete |
+| Frontend Integration | ✅ Complete |
+| Hardware–Software Integration | ✅ Complete |
+| End-to-End System Testing | ✅ Complete |
+
+---
+
+## 🔮 &nbsp;10. Future Possibilities
+
+Technology never stops evolving. Potential enhancements include:
+
+- End-to-end encrypted communication.
+- Improved packet acknowledgement and retransmission.
+- Advanced device authentication.
+- Network fault tolerance.
+- Enhanced GPS mapping and visualization.
+- Improved audio and image compression.
+- Cloud deployment and scalability.
+- Advanced analytics and monitoring.
+
+---
+
+## 👥 &nbsp;11. Project Information
+
+| Detail | Description |
+|---|---|
+| Project | LORA-CAST |
+| Full Name | LoRa-Based Distributed Tactical Communication and Situational Awareness System |
+| Domain | IoT, Embedded Systems, Wireless Communication |
+| Hardware | ESP32, LoRa, GPS, Camera, Audio |
+| Software | Python, FastAPI, WebSockets, Supabase |
+| Repository | [VenomStriker859/LORA-CAST](https://github.com/VenomStriker859/LORA-CAST) |
+
+---
+
+<br>
+
+<h2 align="center">💙 A SIGNAL RECEIVED. A PROJECT COMPLETED.</h2>
+
 <p align="center">
-  <strong>🛡️ LORA-CAST</strong><br>
-  Connecting devices. Delivering signals. Building situational awareness.
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&pause=1000&color=00E5FF&center=true&vCenter=true&width=550&height=65&lines=TRANSMISSION+COMPLETE...;ALL+SYSTEMS+CONNECTED+%E2%9C%93;THANK+YOU+FOR+VISITING+%F0%9F%92%99;SEE+YOU+ON+THE+NEXT+MISSION+%F0%9F%9A%80" alt="Animated thank you message">
 </p>
 
 <p align="center">
-  <em>Built with Python, FastAPI, WebSockets, ESP32, and LoRa.</em>
+  <code>ESP32</code> &nbsp;•&nbsp; <code>LoRa</code> &nbsp;•&nbsp; <code>FastAPI</code> &nbsp;•&nbsp; <code>WebSockets</code>
+</p>
+
+<p align="center">
+  <b>Made with 💙, curiosity, teamwork, and a lot of debugging.</b>
+</p>
+
+<p align="center">
+  <sub>📡 LORA-CAST — End of transmission.</sub>
 </p>
