@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=45&pause=1000&color=00E5FF&center=true&vCenter=true&width=750&height=90&lines=LORA-CAST+%F0%9F%93%A1" alt="LORA-CAST Animated Title">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=45&pause=100&color=00E5FF&center=true&vCenter=true&width=750&height=90&lines=LORA-CAST+%F0%9F%93%A1" alt="LORA-CAST Animated Title">
 </p>
 
 <h3 align="center">LoRa-Based Distributed Tactical Communication & Situational Awareness System</h3>
