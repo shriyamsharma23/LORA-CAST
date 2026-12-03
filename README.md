@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=45&pause=100&color=00E5FF&center=true&vCenter=true&width=750&height=90&lines=LORA-CAST+%F0%9F%93%A1" alt="LORA-CAST Animated Title">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=45&pause=100&color=00E5FF&center=true&vCenter=true&width=750&height=90&lines=SENTINEL-X+%F0%9F%93%A1" alt="SENTINEL-X Animated Title">
 </p>
 
 <h3 align="center">LoRa-Based Distributed Tactical Communication & Situational Awareness System</h3>
@@ -29,11 +29,11 @@
 
 ## 🌐 01. The Mission
 
-**LORA-CAST** is an integrated hardware and software communication platform designed to establish connectivity between distributed field devices and a centralized situational-awareness dashboard.
+**SENTINEL-X** is an integrated hardware and software communication platform designed to establish connectivity between distributed field devices and a centralized situational-awareness dashboard.
 
 Built around **ESP32 and LoRa technology**, the system collects, transmits, processes, and visualizes field information through an integrated communication pipeline.
 
-From wireless data transmission to live dashboard updates, LORA-CAST brings embedded systems, multimedia communication, backend infrastructure, and real-time monitoring together.
+From wireless data transmission to live dashboard updates, SENTINEL-X brings embedded systems, multimedia communication, backend infrastructure, and real-time monitoring together.
 
 > **One network. Multiple devices. Real-time information.**
 
@@ -175,7 +175,7 @@ flowchart TD
 
 ## 🧠 05. Backend Engineering
 
-The backend acts as the central processing layer of LORA-CAST, connecting hardware communication with database services and the frontend dashboard.
+The backend acts as the central processing layer of SENTINEL-X, connecting hardware communication with database services and the frontend dashboard.
 
 ### ⚡ FastAPI REST Services
 
@@ -229,7 +229,7 @@ Frontend Playback
 ## 📂 06. Project Structure
 
 ```text
-LORA-CAST/
+SENTINEL-X/
 │
 ├── backend/
 │   ├── app/
@@ -281,8 +281,8 @@ LORA-CAST/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/VenomStriker859/LORA-CAST.git
-cd LORA-CAST
+git clone https://github.com/VenomStriker859/SENTINEL-X.git
+cd SENTINEL-X
 ```
 
 ### 2. Create a Virtual Environment
@@ -412,12 +412,12 @@ Technology never stops evolving. Potential enhancements include:
 
 | Detail | Description |
 |---|---|
-| Project | LORA-CAST |
+| Project | SENTINEL-X |
 | Full Name | LoRa-Based Distributed Tactical Communication and Situational Awareness System |
 | Domain | IoT, Embedded Systems, Wireless Communication |
 | Hardware | ESP32, LoRa, GPS, Camera, Audio |
 | Software | Python, FastAPI, WebSockets, Supabase |
-| Repository | [VenomStriker859/LORA-CAST](https://github.com/VenomStriker859/LORA-CAST) |
+| Repository | [VenomStriker859/SENTINEL-X](https://github.com/VenomStriker859/SENTINEL-X) |
 
 ---
 
@@ -438,5 +438,5 @@ Technology never stops evolving. Potential enhancements include:
 </p>
 
 <p align="center">
-  <sub>📡 LORA-CAST — End of transmission.</sub>
+  <sub>📡 SENTINEL-X — End of transmission.</sub>
 </p>
